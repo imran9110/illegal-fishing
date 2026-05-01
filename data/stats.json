@@ -1,0 +1,17 @@
+{
+  "global_losses_billion_usd": 23.5,
+  "percent_overfished": 34,
+  "illegal_catch_percent": 20,
+  "countries_affected": 142,
+  "species_at_risk": 520,
+  "annual_illegal_tons": 26000000,
+  "regional_data": [
+    { "region": "West Africa", "illegal_catch_tons": 1200000 },
+    { "region": "Southeast Asia", "illegal_catch_tons": 2500000 },
+    { "region": "South America", "illegal_catch_tons": 800000 },
+    { "region": "Pacific Islands", "illegal_catch_tons": 500000 },
+    { "region": "Indian Ocean", "illegal_catch_tons": 900000 }
+  ],
+  "trend_years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
+  "trend_losses_billion": [18, 19, 20.5, 21, 22, 23, 24, 25, 26]
+}
